@@ -16,7 +16,7 @@ Claude Code reads provider configuration (`CLAUDE_CODE_USE_BEDROCK`, `AWS_REGION
 Clone the repo and wire it into your shell:
 
 ```sh
-git clone <repo-url> ~/Code/ClaudeSwitchProvider
+git clone https://github.com/erikbuild/ClaudeSwitchProvider.git ~/Code/ClaudeSwitchProvider
 ```
 
 Then add these two lines near the bottom of `~/.zshrc` (or your shell's rc file):
