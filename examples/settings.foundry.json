@@ -1,0 +1,6 @@
+{
+  "env": {
+    "CLAUDE_CODE_USE_FOUNDRY": "1"
+  },
+  "model": "claude-opus-4-6"
+}

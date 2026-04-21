@@ -1,0 +1,8 @@
+{
+  "env": {
+    "CLAUDE_CODE_USE_VERTEX": "1",
+    "CLOUD_ML_REGION": "us-east5",
+    "ANTHROPIC_VERTEX_PROJECT_ID": "your-gcp-project-id"
+  },
+  "model": "claude-opus-4-6@20250101"
+}

@@ -1,4 +1,5 @@
 secrets.env
 *.bak
 settings.*.json
+!examples/settings.*.json
 .DS_Store
