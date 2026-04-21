@@ -1,0 +1,4 @@
+secrets.env
+*.bak
+settings.*.json
+.DS_Store
